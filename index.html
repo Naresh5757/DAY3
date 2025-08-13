@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>Dashboard</h1>
+            </div>
+            <div class="controls">
+                <button id="getUsers">Load All Users</button>
+                <button id="addUser" class="btn-success">Add New User</button>
+                <button id="processData" class="btn-warning">Process Data</button>
+                <button id="clearLogs" class="btn-danger">Clear Logs</button>
+            </div>
+        </header>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-label">Total Users</div>
+                <div id="totalUsers" class="stat-value">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Active Users</div>
+                <div id="activeUsers" class="stat-value">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Unique Domains</div>
+                <div id="domains" class="stat-value">0</div>
+            </div>
+        </div>
+        
+        <div class="dashboard">
+            <div class="panel">
+                <div class="panel-header">User Directory</div>
+                <div id="usersList" class="users-container">
+                    <p class="empty-message">No users found. Click "Load All Users" to start.</p>
+                </div>
+            </div>
+            
+            <div class="panel">
+                <div class="panel-header">System Logs</div>
+                <div id="logList" class="log-container">
+                    <div class="log-entry info">
+                        <span class="timestamp">[System]</span>
+                        <span class="method">INFO</span>
+                        <span>Dashboard initialized. Click "Load All Users" to start.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
